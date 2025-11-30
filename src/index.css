@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray-50: #f9fafb;
+  --color-gray-900: #111827;
+  /* Add other colors if needed or rely on defaults if they work */
+}
+
+/* 
+  In v4, standard colors like gray-50 might need to be explicitly imported or the theme source imported.
+  However, @import "tailwindcss"; should include the default theme.
+  Let's try just the import and the apply.
+*/
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
